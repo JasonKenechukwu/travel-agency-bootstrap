@@ -1,0 +1,24 @@
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1920x700?text=Beautiful+Travel+Destination') center/cover no-repeat;
+
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  z-index: -1;
+}
+
+.position-absolute {
+  opacity: 0.65;
+  z-index: -1;
+}
+
+.container {
+  z-index: 2;
+}
+
+.card-img-top {
+  width: 100% !important;
+  height: 300px !important;
+  object-fit: cover; /* This is the magic - crops nicely without streching */
+  object-position: center; /* Centers the image */
+}

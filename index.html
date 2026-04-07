@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExploreLagos - Travel Agency</title>
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar will go here -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <!-- I commented (bg-body-tertiary)-->
+      <div class="container">
+        <!-- container-fluid -->
+        <!-- Logo on the left -->
+        <a class="navbar-brand fw-bold fs-3" href="#"> ExploreLagos </a>
+
+        <!-- Hamburger button for mobile -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <!-- ms-auto pushes links to the right -->
+
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <!-- I Omitted (active) and (aria-current="page")-->
+
+            <li class="nav-item">
+              <a class="nav-link" href="#destinations">Destinations</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#tours">Tours</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section will go here -->
+    <section id="home" class="hero position-relative text-white text-center d-flex align-items-center py-5">
+
+      <!-- Background Image -->
+      <img src="images/photo-1618828665347-d870c38c95c7.avif" alt="Scenic Travel Destination" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+
+      <!-- Dark Overlay -->
+      <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark">
+      </div>
+
+      <!-- Content -->
+      <div class="container position-relative py-5">
+        <h1 class="display-3 fw-bold mb-4">Discover Lagos & Beyond</h1>
+
+        <p class="lead fs-4 mb-5">
+          Unforgettable adventures, rich culture, and beautiful destinations await you
+        </p>
+
+        <a href="#destinations" class="btn btn-lg btn-primary px-5 py-3">
+          Start Your Journey
+        </a>
+      </div>
+    </section>
+
+    <!-- Destinations Section will go here -->
+    <section id="destinations" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5 display-5 fw-bold">Popular Destinations</h2>
+
+        <div class="row g-4">
+          <!-- Destination 1 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm border-0">
+              <img
+                src="images/lekki-conservation-centre-aerial-view.jpeg"
+                class="card-img-top"
+                alt="Lekki Conservation Centre"
+              />
+
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-tittle">Lekki Conservation Centre</h5>
+                <p class="card-text">
+                  Explore the beautiful canopy walkway and rich wildlife in the
+                  heart of Lagos. A perfect escape into nature.
+                </p>
+                <br />
+                <a href="#" class="btn btn-primary mt-auto"> Learn More </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination 2 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm border-0">
+              <img src="images/OIP.webp" class="card-img-top" alt="Badagry" />
+
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-tittle">Badagry Slave Trade Relics</h5>
+                <p class="card-text">
+                  Discover the historical significance of Badagry with it's
+                  ancient relics and beautiful coastline. A journey through
+                  history.
+                </p>
+                <a href="#" class="btn btn-primary mt-auto"> Learn More </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination 3 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm border-0">
+              <img
+                src="images/05fab8cb0e4783-exclusive-two-bedroom-beach-house-detached-bungalows-short-let-lekki-lagos.jpg"
+                class="card-img-top"
+                alt="Eleko Beach"
+              />
+
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-tittle">Eleko Beach</h5>
+                <p class="card-text">
+                  Relax on the pristine shores of Eleko Beach. Enjoy water
+                  sports, fresh seafood, and breathtaking ocean views just
+                  outside Lagos.
+                </p>
+                <a href="#" class="btn btn-primary mt-auto"> Learn More </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination 4 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm border-0">
+              <img
+                src="images/2016-02-02_56b0e4915645a_NationalTheater.jpg"
+                class="card-img-top"
+                alt="National Theatre Lagos"
+              />
+
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-tittle">National Theatre Lagos</h5>
+                <p class="card-text">
+                  Experience the rich cultural heritage of Nigeria at the iconic
+                  National Theatre. Home to world-class performances, festivals,
+                  and artistic exhibitions.
+                </p>
+                <a href="#" class="btn btn-primary mt-auto"> Learn More </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tours Section will go here -->
+    <section id="tours" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 display-5 fw-bold">Our Tour Packages</h2>
+
+        <div class="accordion" id="toursAccordion">
+          <!-- Tour Package 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#tour1"
+              >
+                Lagos City Explorer (2 Days)
+              </button>
+            </h2>
+
+            <div
+              id="tour1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Discover the vibrant heart of Lagos with guided tours to iconic
+                landmarks, local markets, and cultural sites. Perfect for
+                first-time visitors.
+                <br /><br />
+                <strong>Price:</strong> &#8358;85,000 per person <br />
+                <a href="#" class="btn btn-primary btn-sm mt-3">
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tour Package 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#tour2"
+              >
+                Badagry Historical Tour (1 Day)
+              </button>
+            </h2>
+
+            <div
+              id="tour2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Step back in time with a visit to the historic slave trade
+                relics, ancient churches, and the beautiful coastline of
+                Badagry.
+                <br /><br />
+                <strong>Price:</strong> &#8358;45,000 per person <br />
+                <a href="#" class="btn btn-primary btn-sm mt-3">
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tour Package 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#tour3"
+              >
+                Lekki & Epe Beach Getaway (3 Days)
+              </button>
+            </h2>
+
+            <div
+              id="tour3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Relax on pristine beaches, enjoy water sports, and experience
+                serene nature at Lekki Conservation Centre and Epe.
+                <br /><br />
+                <strong>Price:</strong> &#8358;120,000 per person <br />
+                <a href="#" class="btn btn-primary btn-sm mt-3">
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tour Package 4 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#tour4"
+              >
+                National Theatre Cultural Experience (1 Day)
+              </button>
+            </h2>
+
+            <div
+              id="tour4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Immerse yourself in Nigeria's rich artistic heritage at the
+                iconic National Theatre. Enjoy live perfomances, exhibitions,
+                and behind-the-scenes tours of this cultural landmark.
+                <br /><br />
+                <strong>Price:</strong> &#8358;35,000 per person <br />
+                <a href="#" class="btn btn-primary btn-sm mt-3">
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section will go here -->
+    <section id="contact" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="text-center mb-5 display-5 fw-bold">Get In Touch</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <form action="">
+              <div class="row g-3">
+                <!-- Name -->
+                <div class="col-md-6">
+                  <div class="form-floating mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      placeholder="Your Name"
+                      required
+                    />
+                    <label for="name"> Your Full Name </label>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-6">
+                  <div class="form-floating mb-3">
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      placeholder="name@example.com"
+                      required
+                    />
+                    <label for="email"> Email Address </label>
+                  </div>
+                </div>
+
+                <!-- Destination of Interest -->
+                <div class="col-12">
+                  <div class="form-floating mb-3">
+                    <select
+                      class="form-select"
+                      name=""
+                      id="destination"
+                      title="Choose a destination"
+                      required
+                    >
+                      <option value="">Choose a destination...</option>
+                      <option value="Lekki">Lekki Conservation Centre</option>
+                      <option value="Badagry">Badagry Historical Tour</option>
+                      <option value="Eleko">Eleko Beach Getaway</option>
+                      <option value="National Theatre">
+                        National Theatre Experience
+                      </option>
+                    </select>
+                    <label for="destination">
+                      Destination of Interest
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Message -->
+                <div class="col-12">
+                  <div class="form-floating mb-3">
+                    <textarea name="" class="form-control" id="message" style="height: 150px;" placeholder="Your Message" required>
+                    </textarea>
+                    <label for="message">
+                      Your Message
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer will go here -->
+    <footer class="bg-dark text-white py-5">
+
+      <div class="container">
+        <div class="row">
+
+          <!-- Left Column -->
+          <div class="col-md-6 mb-4">
+            <h5 class="fw-bold">
+              ExploreLagos
+            </h5>
+            <p>
+              Creating unforgettable travel experiences across Lagos and beyond since 2024.
+            </p>
+          </div>
+
+          <!-- Right Column-->
+          <div class="col-md-6 text-md-end">
+            <h5 class="fw-bold mb-3">
+              Follow Us
+            </h5>
+
+            <div class="d-flex justify-content-md-end gap-3">
+              <a href="#" class="text-white fs-4" title="Follow us on Facebook">
+                <i class="fab fa-facebook"></i>
+              </a>
+
+              <a href="#" class="text-white fs-4" title="Follow us on Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a href="#" class="text-white fs-4" title="Follow us on Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+
+              <a href="#" class="text-white fs-4" title="Follow us on WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="my-4">
+
+        <div class="text-center>
+          <p class="mb-1">
+            &copy; 2026 ExploreLagos Travel Agency. All Rights Reserved.
+          </p>
+          <p>
+            Made with &#10084; in Lagos, Nigeria
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.3 JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
